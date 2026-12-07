@@ -1,0 +1,9 @@
+=================== checksec ===================
+    Arch:       i386-32-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x8048000)
+
+=================== 运行 exploit, 执行 id 验证 shell ===================
+uid=1000(archer) gid=1000(archer) groups=1000(archer),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),1001(docker)
